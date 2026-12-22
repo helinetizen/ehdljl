@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "package": "pvpmod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BlockItemMixin",
+    "ChorusFruitItemMixin",
+    "CommandsMixin",
+    "CrafterBlockEntityMixin",
+    "ExplosionMixin",
+    "FarmBlockMixin",
+    "LivingEntityMixin",
+    "PistonBaseBlockMixin",
+    "ServerPlayerAccessor",
+    "SlotMixin",
+    "ThrownEnderpearlMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
